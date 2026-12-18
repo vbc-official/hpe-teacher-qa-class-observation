@@ -1,0 +1,17 @@
+{
+  "name": "hpe-teacher-qa-class-observation",
+  "displayName": "Kiểm soát chất lượng giảng dạy, dự giờ và đánh giá giáo viên",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hpe-teacher-qa-class-observation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm soát chất lượng giảng dạy, dự giờ và đánh giá giáo viên - Xây dựng hệ thống đảm bảo chất lượng giảng dạy (Academic QA) thông qua quy trình dự giờ định | AI Skill Y tế & Giáo dục",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hpe-teacher-qa-class-observation cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hpe-teacher-qa-class-observation"
+  ]
+}
